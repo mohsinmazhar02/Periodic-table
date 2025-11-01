@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Periodic Table of Elements</title>
+    <style>
+        body {
+            background-color: #000;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: #00ffff;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #ccc;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: auto;
+        }
+
+        td {
+            width: 45px;
+            height: 45px;
+            border: 1px solid #333;
+            text-align: center;
+            vertical-align: middle;
+            font-weight: bold;
+            border-radius: 6px;
+        }
+
+        /* Color categories (similar to uploaded image) */
+        .alkali { background-color: #2b5cff; }          /* Blue */
+        .alkaline { background-color: #a66ef7; }        /* Purple */
+        .transition { background-color: #ff4b5c; }      /* Red */
+        .postmetal { background-color: #f58220; }       /* Orange */
+        .metalloid { background-color: #00c2c7; }       /* Cyan */
+        .nonmetal { background-color: #00e1a6; }        /* Green */
+        .noble { background-color: #00e5ff; }           /* Aqua */
+        .lanthanoid { background-color: #4472c4; }      /* Blue-purple */
+        .actinoid { background-color: #7030a0; }        /* Deep purple */
+        .empty { border: none; background: none; }
+
+        caption {
+            color: #00ffff;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        td small {
+            display: block;
+            font-size: 10px;
+            font-weight: normal;
+        }
+
+        a {
+            color: #00ffff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Periodic Table of Elements</h1>
+    
+
+    <table>
+        
+
+        <!-- Row 1 -->
+        <tr>
+            <td class="nonmetal">H<small>1</small></td>
+            <td colspan="16" class="empty"></td>
+            <td class="noble">He<small>2</small></td>
+        </tr>
+
+        <!-- Row 2 -->
+        <tr>
+            <td class="alkali">Li<small>3</small></td>
+            <td class="alkaline">Be<small>4</small></td>
+            <td colspan="10" class="empty"></td>
+            <td class="metalloid">B<small>5</small></td>
+            <td class="nonmetal">C<small>6</small></td>
+            <td class="nonmetal">N<small>7</small></td>
+            <td class="nonmetal">O<small>8</small></td>
+            <td class="nonmetal">F<small>9</small></td>
+            <td class="noble">Ne<small>10</small></td>
+        </tr>
+
+        <!-- Row 3 -->
+        <tr>
+            <td class="alkali">Na<small>11</small></td>
+            <td class="alkaline">Mg<small>12</small></td>
+            <td colspan="10" class="empty"></td>
+            <td class="postmetal">Al<small>13</small></td>
+            <td class="metalloid">Si<small>14</small></td>
+            <td class="nonmetal">P<small>15</small></td>
+            <td class="nonmetal">S<small>16</small></td>
+            <td class="nonmetal">Cl<small>17</small></td>
+            <td class="noble">Ar<small>18</small></td>
+        </tr>
+
+        <!-- Row 4 -->
+        <tr>
+            <td class="alkali">K<small>19</small></td>
+            <td class="alkaline">Ca<small>20</small></td>
+            <td class="transition">Sc<small>21</small></td>
+            <td class="transition">Ti<small>22</small></td>
+            <td class="transition">V<small>23</small></td>
+            <td class="transition">Cr<small>24</small></td>
+            <td class="transition">Mn<small>25</small></td>
+            <td class="transition">Fe<small>26</small></td>
+            <td class="transition">Co<small>27</small></td>
+            <td class="transition">Ni<small>28</small></td>
+            <td class="transition">Cu<small>29</small></td>
+            <td class="transition">Zn<small>30</small></td>
+            <td class="postmetal">Ga<small>31</small></td>
+            <td class="metalloid">Ge<small>32</small></td>
+            <td class="metalloid">As<small>33</small></td>
+            <td class="nonmetal">Se<small>34</small></td>
+            <td class="nonmetal">Br<small>35</small></td>
+            <td class="noble">Kr<small>36</small></td>
+        </tr>
+
+        <!-- Row 5 -->
+        <tr>
+            <td class="alkali">Rb<small>37</small></td>
+            <td class="alkaline">Sr<small>38</small></td>
+            <td class="transition">Y<small>39</small></td>
+            <td class="transition">Zr<small>40</small></td>
+            <td class="transition">Nb<small>41</small></td>
+            <td class="transition">Mo<small>42</small></td>
+            <td class="transition">Tc<small>43</small></td>
+            <td class="transition">Ru<small>44</small></td>
+            <td class="transition">Rh<small>45</small></td>
+            <td class="transition">Pd<small>46</small></td>
+            <td class="transition">Ag<small>47</small></td>
+            <td class="transition">Cd<small>48</small></td>
+            <td class="postmetal">In<small>49</small></td>
+            <td class="postmetal">Sn<small>50</small></td>
+            <td class="metalloid">Sb<small>51</small></td>
+            <td class="metalloid">Te<small>52</small></td>
+            <td class="nonmetal">I<small>53</small></td>
+            <td class="noble">Xe<small>54</small></td>
+        </tr>
+
+        <!-- Row 6 -->
+        <tr>
+            <td class="alkali">Cs<small>55</small></td>
+            <td class="alkaline">Ba<small>56</small></td>
+            <td class="lanthanoid">*</td>
+            <td class="transition">Hf<small>72</small></td>
+            <td class="transition">Ta<small>73</small></td>
+            <td class="transition">W<small>74</small></td>
+            <td class="transition">Re<small>75</small></td>
+            <td class="transition">Os<small>76</small></td>
+            <td class="transition">Ir<small>77</small></td>
+            <td class="transition">Pt<small>78</small></td>
+            <td class="transition">Au<small>79</small></td>
+            <td class="transition">Hg<small>80</small></td>
+            <td class="postmetal">Tl<small>81</small></td>
+            <td class="postmetal">Pb<small>82</small></td>
+            <td class="postmetal">Bi<small>83</small></td>
+            <td class="metalloid">Po<small>84</small></td>
+            <td class="nonmetal">At<small>85</small></td>
+            <td class="noble">Rn<small>86</small></td>
+        </tr>
+
+        <!-- Row 7 -->
+        <tr>
+            <td class="alkali">Fr<small>87</small></td>
+            <td class="alkaline">Ra<small>88</small></td>
+            <td class="actinoid">**</td>
+            <td class="transition">Rf<small>104</small></td>
+            <td class="transition">Db<small>105</small></td>
+            <td class="transition">Sg<small>106</small></td>
+            <td class="transition">Bh<small>107</small></td>
+            <td class="transition">Hs<small>108</small></td>
+            <td class="transition">Mt<small>109</small></td>
+            <td class="transition">Ds<small>110</small></td>
+            <td class="transition">Rg<small>111</small></td>
+            <td class="transition">Cn<small>112</small></td>
+            <td class="postmetal">Nh<small>113</small></td>
+            <td class="postmetal">Fl<small>114</small></td>
+            <td class="postmetal">Mc<small>115</small></td>
+            <td class="postmetal">Lv<small>116</small></td>
+            <td class="nonmetal">Ts<small>117</small></td>
+            <td class="noble">Og<small>118</small></td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- Lanthanoids and Actinoids -->
+    <table>
+        <caption>Lanthanoids and Actinoids</caption>
+        <tr>
+            <td class="lanthanoid">La<small>57</small></td>
+            <td class="lanthanoid">Ce<small>58</small></td>
+            <td class="lanthanoid">Pr<small>59</small></td>
+            <td class="lanthanoid">Nd<small>60</small></td>
+            <td class="lanthanoid">Pm<small>61</small></td>
+            <td class="lanthanoid">Sm<small>62</small></td>
+            <td class="lanthanoid">Eu<small>63</small></td>
+            <td class="lanthanoid">Gd<small>64</small></td>
+            <td class="lanthanoid">Tb<small>65</small></td>
+            <td class="lanthanoid">Dy<small>66</small></td>
+            <td class="lanthanoid">Ho<small>67</small></td>
+            <td class="lanthanoid">Er<small>68</small></td>
+            <td class="lanthanoid">Tm<small>69</small></td>
+            <td class="lanthanoid">Yb<small>70</small></td>
+            <td class="lanthanoid">Lu<small>71</small></td>
+        </tr>
+        <tr>
+            <td class="actinoid">Ac<small>89</small></td>
+            <td class="actinoid">Th<small>90</small></td>
+            <td class="actinoid">Pa<small>91</small></td>
+            <td class="actinoid">U<small>92</small></td>
+            <td class="actinoid">Np<small>93</small></td>
+            <td class="actinoid">Pu<small>94</small></td>
+            <td class="actinoid">Am<small>95</small></td>
+            <td class="actinoid">Cm<small>96</small></td>
+            <td class="actinoid">Bk<small>97</small></td>
+            <td class="actinoid">Cf<small>98</small></td>
+            <td class="actinoid">Es<small>99</small></td>
+            <td class="actinoid">Fm<small>100</small></td>
+            <td class="actinoid">Md<small>101</small></td>
+            <td class="actinoid">No<small>102</small></td>
+            <td class="actinoid">Lr<small>103</small></td>
+        </tr>
+    </table>
+
+    <br><br>
+    
+
+</body>
+</html>
